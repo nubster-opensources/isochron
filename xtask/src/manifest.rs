@@ -193,7 +193,7 @@ thiserror = \"2\"
 name = \"isochron\"\n\
 version = \"0.1.1\"\n\
 edition = \"2024\"\n\
-rust-version = \"1.89\"\n\
+rust-version = \"1.94\"\n\
 \n\
 [dependencies]\n\
 time = { version = \"0.3\", features = [\"macros\"] }\n\
