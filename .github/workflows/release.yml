@@ -33,7 +33,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@e97e2d8cc328f1b50210efc529dca0028893a2d9 # v1
         with:
-          toolchain: "1.89.0"
+          toolchain: "1.94.0"
           components: rustfmt, clippy
 
       - name: Verify the release tag
@@ -79,7 +79,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@e97e2d8cc328f1b50210efc529dca0028893a2d9 # v1
         with:
-          toolchain: "1.89.0"
+          toolchain: "1.94.0"
 
       # Trusted publishing: crates.io mints a short lived token for this
       # workflow in this environment. No long lived registry token exists.
@@ -105,7 +105,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@e97e2d8cc328f1b50210efc529dca0028893a2d9 # v1
         with:
-          toolchain: "1.89.0"
+          toolchain: "1.94.0"
 
       - name: Extract the release notes
         env:
