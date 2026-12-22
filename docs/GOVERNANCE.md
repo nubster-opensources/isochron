@@ -65,12 +65,11 @@ request. Contribution guidelines live in
 
 - Every change to `main` lands through a pull request.
 - No approving review is required, for the reason given under
-  [Maintainers](#maintainers). The automated review, reported as the
-  `team / ai-review` status check, is required and runs on every pull request.
+  [Maintainers](#maintainers).
 - These status checks must pass before a pull request can merge, under exactly
   these names: `test (ubuntu-latest)`, `test (macos-latest)`,
-  `test (windows-latest)`, `msrv`, `deny`, `team / ai-review`,
-  `Documentation`, `SemVer` and `Features`.
+  `test (windows-latest)`, `msrv`, `deny`, `Documentation`,
+  `SemVer` and `Features`.
 - The `test`, `msrv` and `deny` checks all run with every feature enabled, so
   none of them exercises the crate as a default consumer builds it. `Features`
   covers that gap: it builds and tests with no default features, then with each
